@@ -12,7 +12,6 @@ title: Поддержка
 
 - **Email:** [partylive.by@yandex.ru](mailto:partylive.by@yandex.ru)
 - **Телефон:** [+375 29 111 13 31](tel:+375291111331)
-- **GitHub Issues:** [сообщить о проблеме](https://github.com/AleksandrRyzhov/wearcast-legal/issues)
 
 Обычно отвечаем в течение 1–3 рабочих дней.
 

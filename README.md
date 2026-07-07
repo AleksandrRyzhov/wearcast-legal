@@ -1,11 +1,11 @@
 # wearcast-legal
 
-Публичные правовые документы приложения [WearCast](https://github.com/AleksandrRyzhov/WearCast) для App Store и Google Play.
+Публичные правовые документы приложения **WearCast** для App Store и Google Play.
 
 **Правообладатель:** Андрей Шаталов  
 **Поддержка:** partylive.by@yandex.ru · +375 29 111 13 31
 
-## Сайт (GitHub Pages)
+## Публичный сайт
 
 - https://aleksandrryzhov.github.io/wearcast-legal/
 - https://aleksandrryzhov.github.io/wearcast-legal/privacy/

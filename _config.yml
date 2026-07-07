@@ -1,5 +1,12 @@
 title: WearCast
 description: Правовая информация приложения WearCast
-theme: jekyll-theme-minimal
 permalink: pretty
 lang: ru
+baseurl: "/wearcast-legal"
+url: "https://aleksandrryzhov.github.io"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
