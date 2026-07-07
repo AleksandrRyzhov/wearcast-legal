@@ -12,9 +12,11 @@ title: Политика конфиденциальности
 
 ## 1. Кто мы
 
+**Правообладатель:** Андрей Шаталов.
+
 WearCast — приложение для iOS и Android, которое показывает прогноз погоды и рекомендации по одежде с учётом температуры, ветра, осадков и ваших предпочтений.
 
-**Контакт:** [страница поддержки](/wearcast-legal/support/)
+**Контакт:** [partylive.by@yandex.ru](mailto:partylive.by@yandex.ru) · [+375 29 111 13 31](tel:+375291111331) · [страница поддержки](/wearcast-legal/support/)
 
 ## 2. Какие данные мы обрабатываем
 
@@ -81,7 +83,7 @@ WearCast — приложение для iOS и Android, которое пока
 - потребовать исправления или удаления;
 - отозвать согласие на обработку (геолокация, микрофон).
 
-Для запросов напишите на [страницу поддержки](/wearcast-legal/support/).
+Для запросов напишите на [partylive.by@yandex.ru](mailto:partylive.by@yandex.ru) или на [страницу поддержки](/wearcast-legal/support/).
 
 ## 9. Изменения политики
 
@@ -89,4 +91,4 @@ WearCast — приложение для iOS и Android, которое пока
 
 ## 10. Контакты
 
-По вопросам конфиденциальности: [Поддержка WearCast](/wearcast-legal/support/)
+**Андрей Шаталов** — [partylive.by@yandex.ru](mailto:partylive.by@yandex.ru) · [Поддержка WearCast](/wearcast-legal/support/)

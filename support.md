@@ -8,8 +8,13 @@ title: Поддержка
 
 ## Связаться с нами
 
-- **GitHub Issues:** [github.com/AleksandrRyzhov/wearcast-legal/issues](https://github.com/AleksandrRyzhov/wearcast-legal/issues)
-- **Email:** замените на свой адрес поддержки перед публикацией в App Store (например `support@wearcast.app`)
+**Владелец и поддержка:** Андрей Шаталов
+
+- **Email:** [partylive.by@yandex.ru](mailto:partylive.by@yandex.ru)
+- **Телефон:** [+375 29 111 13 31](tel:+375291111331)
+- **GitHub Issues:** [сообщить о проблеме](https://github.com/AleksandrRyzhov/wearcast-legal/issues)
+
+Обычно отвечаем в течение 1–3 рабочих дней.
 
 ## Частые вопросы
 

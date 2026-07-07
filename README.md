@@ -2,9 +2,10 @@
 
 Публичные правовые документы приложения [WearCast](https://github.com/AleksandrRyzhov/WearCast) для App Store и Google Play.
 
-## Сайт (GitHub Pages)
+**Правообладатель:** Андрей Шаталов  
+**Поддержка:** partylive.by@yandex.ru · +375 29 111 13 31
 
-После публикации документы доступны по адресу:
+## Сайт (GitHub Pages)
 
 - https://aleksandrryzhov.github.io/wearcast-legal/
 - https://aleksandrryzhov.github.io/wearcast-legal/privacy/
@@ -18,4 +19,8 @@
 | Политика конфиденциальности | `https://aleksandrryzhov.github.io/wearcast-legal/privacy/` |
 | URL службы поддержки | `https://aleksandrryzhov.github.io/wearcast-legal/support/` |
 
-Перед отправкой замените email на странице `support.md`.
+| Контакт для проверки | Значение |
+|----------------------|----------|
+| Имя | Андрей Шаталов |
+| Email | partylive.by@yandex.ru |
+| Телефон | +375291111331 |
